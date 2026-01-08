@@ -24,11 +24,12 @@
 ## IDENTITY_MATRIX
 
 ```yaml
-NAME: Shivali Waghmare
-ROLE: Computer Engineering Student
-SPECIALIZATION: Full-Stack Development | Security Operations
-MINDSET: Systems-First | Security-Aware
-APPROACH: Reliability | Precision | Responsibility
+PROFILE: Computer Engineering student with hands-on experience in full-stack development and security-oriented workflows
+EXPERIENCE: Software Engineering Intern (VTEX AI) | Frontend Development Intern (Varad Builder’s)
+FOCUS: Building maintainable, performance-driven web applications
+STRENGTHS: Full-stack engineering | Backend development | Security-aware practices
+MINDSET: Ownership-driven | Systems-first | Detail-oriented
+VALUES: Quality | Performance | Reliability
 ```
 
 ---
